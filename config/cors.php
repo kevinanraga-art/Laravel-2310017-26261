@@ -21,7 +21,10 @@ return [
 
     'allowed_origins' => ['*'],
 
-    'allowed_origins_patterns' => [],
+    'allowed_origins_patterns' => [
+        '/^https:\/\/.*\.expo\.dev$/',
+        '/^https:\/\/.*\.railway\.app$/',
+    ],
 
     'allowed_headers' => ['*'],
 
